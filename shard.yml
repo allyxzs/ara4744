@@ -1,0 +1,10 @@
+name: ara4744
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stage Makeup Curator — stage makeup curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4744, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4744:
+    main: src/main.cr
